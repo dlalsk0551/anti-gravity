@@ -1,0 +1,512 @@
+[
+  {
+    "title": "용의자 X의 헌신",
+    "author": "히가시노 게이고",
+    "publisher": "재인",
+    "publish_year": "2017",
+    "genre_id": "mystery",
+    "isbn": "9788990982698",
+    "class_no": "833.6",
+    "description": "천재 물리학자 유카와와 천재 수학자 이시가미가 벌이는 치밀한 알리바이 두뇌 대결."
+  },
+  {
+    "title": "그리고 아무도 없었다",
+    "author": "애거서 크리스티",
+    "publisher": "해문출판사",
+    "publish_year": "2014",
+    "genre_id": "mystery",
+    "isbn": "9788938201010",
+    "class_no": "843",
+    "description": "외딴 섬에 초대된 열 명의 인물이 동요 가사대로 차례로 사라지는 고전 추리 소설의 걸작."
+  },
+  {
+    "title": "7년의 밤",
+    "author": "정유정",
+    "publisher": "은행나무",
+    "publish_year": "2011",
+    "genre_id": "mystery",
+    "isbn": "9788956604992",
+    "class_no": "813.7",
+    "description": "우발적 사고와 끔찍한 복수극이 7년의 시간을 넘어 교차하는 한국형 스릴러."
+  },
+  {
+    "title": "살인자의 기억법",
+    "author": "김영하",
+    "publisher": "문학동네",
+    "publish_year": "2013",
+    "genre_id": "mystery",
+    "isbn": "9788954622035",
+    "class_no": "813.7",
+    "description": "알츠하이머에 걸린 은퇴한 연쇄살인범이 딸을 지키기 위해 기억과 싸우는 미스터리."
+  },
+  {
+    "title": "우리가 빛의 속도로 갈 수 없다면",
+    "author": "김초엽",
+    "publisher": "허블",
+    "publish_year": "2019",
+    "genre_id": "sf",
+    "isbn": "9791190090018",
+    "class_no": "813.7",
+    "description": "소수자와 경계인의 시선으로 우주와 과학, 인간의 온기를 그려낸 한국 SF 단편집."
+  },
+  {
+    "title": "프로젝트 헤일메리",
+    "author": "앤디 위어",
+    "publisher": "알에이치코리아",
+    "publish_year": "2021",
+    "genre_id": "sf",
+    "isbn": "9788925588735",
+    "class_no": "843.6",
+    "description": "기억을 잃은 채 우주선에서 깨어난 주인공이 인류를 구하기 위해 외계 존재와 협력하는 하드 SF."
+  },
+  {
+    "title": "천 개의 파랑",
+    "author": "천선란",
+    "publisher": "허블",
+    "publish_year": "2020",
+    "genre_id": "sf",
+    "isbn": "9791190090261",
+    "class_no": "813.7",
+    "description": "하늘을 본 적 없는 기수 휴머노이드 콜리와 경주마 투데이, 그리고 다정한 사람들의 이야기."
+  },
+  {
+    "title": "당신 인생의 이야기",
+    "author": "테드 창",
+    "publisher": "엘리",
+    "publish_year": "2016",
+    "genre_id": "sf",
+    "isbn": "9791186757369",
+    "class_no": "843.6",
+    "description": "언어와 시간, 자유의지에 대한 철학적 질문을 정교한 사유 실험으로 풀어낸 SF 걸작선."
+  },
+  {
+    "title": "오만과 편견",
+    "author": "제인 오스틴",
+    "publisher": "민음사",
+    "publish_year": "2003",
+    "genre_id": "romance",
+    "isbn": "9788937460883",
+    "class_no": "843",
+    "description": "첫인상의 편견과 자존심을 넘어 서로를 이해해 가는 엘리자베스와 다아시의 고전 로맨스."
+  },
+  {
+    "title": "미 비포 유",
+    "author": "조조 모예스",
+    "publisher": "살림",
+    "publish_year": "2013",
+    "genre_id": "romance",
+    "isbn": "9788952227492",
+    "class_no": "843.6",
+    "description": "삶의 의미를 잃은 남자와 밝은 에너지를 지닌 간병인이 만나 서로의 인생을 바꾸는 이야기."
+  },
+  {
+    "title": "콜 미 바이 유어 네임",
+    "author": "안드레 애치먼",
+    "publisher": "잔",
+    "publish_year": "2018",
+    "genre_id": "romance",
+    "isbn": "9791188719136",
+    "class_no": "843.6",
+    "description": "1980년대 이탈리아의 뜨거운 여름, 첫사랑의 설렘과 아련한 기억을 섬세하게 그린 작품."
+  },
+  {
+    "title": "달러구트 꿈 백화점",
+    "author": "이미예",
+    "publisher": "팩토리나인",
+    "publish_year": "2020",
+    "genre_id": "fantasy",
+    "isbn": "9791165341909",
+    "class_no": "813.7",
+    "description": "잠들어야만 입장할 수 있는 신비한 백화점에서 꿈을 사고파는 따뜻한 힐링 판타지."
+  },
+  {
+    "title": "어스시의 마법사",
+    "author": "어슐러 K. 르 귄",
+    "publisher": "황금가지",
+    "publish_year": "2022",
+    "genre_id": "fantasy",
+    "isbn": "9791158888558",
+    "class_no": "843.5",
+    "description": "진정한 이름과 균형의 철학을 바탕으로 성장해 나가는 마법사 게드의 모험."
+  },
+  {
+    "title": "반지의 제왕: 반지 원정대",
+    "author": "J.R.R. 톨킨",
+    "publisher": "아르테",
+    "publish_year": "2021",
+    "genre_id": "fantasy",
+    "isbn": "9788950992972",
+    "class_no": "843.5",
+    "description": "절대반지를 파괴하기 위해 호빗과 동료들이 떠나는 현대 하이 판타지의 원형."
+  },
+  {
+    "title": "눈물을 마시는 새",
+    "author": "이영도",
+    "publisher": "황금가지",
+    "publish_year": "2003",
+    "genre_id": "fantasy",
+    "isbn": "9788982735585",
+    "class_no": "813.7",
+    "description": "인간, 레콘, 도깨비, 나가 네 종족이 얽히며 독창적인 세계관을 펼치는 한국 판타지 명작."
+  },
+  {
+    "title": "칼의 노래",
+    "author": "김훈",
+    "publisher": "문학동네",
+    "publish_year": "2012",
+    "genre_id": "history_novel",
+    "isbn": "9788954617970",
+    "class_no": "813.6",
+    "description": "임진왜란기 이순신의 고독한 내면과 전쟁의 본질을 절제된 문체로 그려낸 역사소설."
+  },
+  {
+    "title": "파친코 1",
+    "author": "이민진",
+    "publisher": "인플루엔셜",
+    "publish_year": "2022",
+    "genre_id": "history_novel",
+    "isbn": "9791168340770",
+    "class_no": "843.6",
+    "description": "일제강점기 부산 영도에서 일본으로 건너간 4대에 걸친 재일조선인 가족의 대서사시."
+  },
+  {
+    "title": "남한산성",
+    "author": "김훈",
+    "publisher": "학고재",
+    "publish_year": "2007",
+    "genre_id": "history_novel",
+    "isbn": "9788956250595",
+    "class_no": "813.6",
+    "description": "병자호란 당시 남한산성에 고립된 47일간 조선 조정의 명분과 실리 대립을 그린 소설."
+  },
+  {
+    "title": "토지 1",
+    "author": "박경리",
+    "publisher": "마로니에북스",
+    "publish_year": "2012",
+    "genre_id": "history_novel",
+    "isbn": "9788960532403",
+    "class_no": "813.6",
+    "description": "구한말부터 해방까지 한민족의 수난과 삶의 끈질긴 생명력을 담아낸 대하소설."
+  },
+  {
+    "title": "하늘과 바람과 별과 시",
+    "author": "윤동주",
+    "publisher": "소와다리",
+    "publish_year": "2016",
+    "genre_id": "poetry",
+    "isbn": "9788994142517",
+    "class_no": "811.6",
+    "description": "어두운 시대 속에서도 부끄럼 없는 양심과 순수를 노래한 윤동주 시인의 유고 시집."
+  },
+  {
+    "title": "서랍에 저녁을 넣어 두었다",
+    "author": "한강",
+    "publisher": "문학과지성사",
+    "publish_year": "2013",
+    "genre_id": "poetry",
+    "isbn": "9788932024639",
+    "class_no": "811.7",
+    "description": "삶의 상처와 빛을 섬세한 시어로 길어 올린 한강 작가의 첫 시집."
+  },
+  {
+    "title": "수학자의 아침",
+    "author": "김소연",
+    "publisher": "문학과지성사",
+    "publish_year": "2013",
+    "genre_id": "poetry",
+    "isbn": "9788932024509",
+    "class_no": "811.7",
+    "description": "일상과 감정의 결을 예리하고 투명한 이미지로 포착한 현대시집."
+  },
+  {
+    "title": "진달래꽃",
+    "author": "김소월",
+    "publisher": "더클래식",
+    "publish_year": "2013",
+    "genre_id": "poetry",
+    "isbn": "9788997332274",
+    "class_no": "811.6",
+    "description": "민요적 율격 속에 이별의 정한과 한국적 서정을 담아낸 근대시의 대표작."
+  },
+  {
+    "title": "물고기는 존재하지 않는다",
+    "author": "룰루 밀러",
+    "publisher": "곰출판",
+    "publish_year": "2021",
+    "genre_id": "essay",
+    "isbn": "9791189327156",
+    "class_no": "844",
+    "description": "과학자의 집념과 인생의 혼돈 속에서 삶의 의미를 다시 묻는 매혹적인 과학 에세이."
+  },
+  {
+    "title": "무소유",
+    "author": "법정",
+    "publisher": "범우사",
+    "publish_year": "2010",
+    "genre_id": "essay",
+    "isbn": "9788908041271",
+    "class_no": "814.6",
+    "description": "소유에서 벗어나 맑고 향기로운 삶의 태도를 성찰하는 한국 대표 수필집."
+  },
+  {
+    "title": "여행의 이유",
+    "author": "김영하",
+    "publisher": "문학동네",
+    "publish_year": "2019",
+    "genre_id": "essay",
+    "isbn": "9788954655972",
+    "class_no": "814.7",
+    "description": "우리가 왜 낯선 곳으로 떠나는지, 여행과 글쓰기의 의미를 풀어낸 산문집."
+  },
+  {
+    "title": "인연",
+    "author": "피천득",
+    "publisher": "샘터",
+    "publish_year": "2012",
+    "genre_id": "essay",
+    "isbn": "9788946418028",
+    "class_no": "814.6",
+    "description": "그리워하면서도 만날 수 없었던 인연들의 여운을 서정적으로 담은 고전 수필."
+  },
+  {
+    "title": "고도를 기다리며",
+    "author": "사뮈엘 베케트",
+    "publisher": "민음사",
+    "publish_year": "2000",
+    "genre_id": "drama",
+    "isbn": "9788937460326",
+    "class_no": "862",
+    "description": "오지 않을 고도를 기다리는 두 방랑자의 대화를 통해 인간 실존을 묻는 부조리극."
+  },
+  {
+    "title": "햄릿",
+    "author": "윌리엄 셰익스피어",
+    "publisher": "민음사",
+    "publish_year": "2000",
+    "genre_id": "drama",
+    "isbn": "9788937460302",
+    "class_no": "842",
+    "description": "복수와 고뇌, 삶과 죽음에 대한 영원한 질문을 던지는 셰익스피어 4대 비극."
+  },
+  {
+    "title": "세일즈맨의 죽음",
+    "author": "아서 밀러",
+    "publisher": "민음사",
+    "publish_year": "2006",
+    "genre_id": "drama",
+    "isbn": "9788937461217",
+    "class_no": "842.5",
+    "description": "아메리칸 드림의 허상 속에서 무너져 가는 평범한 가장의 비극을 그린 현대 희곡."
+  },
+  {
+    "title": "인형의 집",
+    "author": "헨리크 입센",
+    "publisher": "열린책들",
+    "publish_year": "2010",
+    "genre_id": "drama",
+    "isbn": "9788932910321",
+    "class_no": "859.2",
+    "description": "가정 내 종속에서 벗어나 한 인간으로 홀로서기를 선언하는 노라의 근대극."
+  },
+  {
+    "title": "총, 균, 쇠",
+    "author": "재레드 다이아몬드",
+    "publisher": "문학사상",
+    "publish_year": "2005",
+    "genre_id": "history_nf",
+    "isbn": "9788970127248",
+    "class_no": "909",
+    "description": "인류 문명의 불균형한 발전 원인을 지리·생태·환경적 조건에서 탐구한 거시 역사서."
+  },
+  {
+    "title": "사피엔스",
+    "author": "유발 하라리",
+    "publisher": "김영사",
+    "publish_year": "2015",
+    "genre_id": "history_nf",
+    "isbn": "9788934972464",
+    "class_no": "909",
+    "description": "인지혁명, 농업혁명, 과학혁명을 거쳐 온 호모 사피엔스의 역사와 미래를 조망한 책."
+  },
+  {
+    "title": "역사란 무엇인가",
+    "author": "E.H. 카",
+    "publisher": "까치",
+    "publish_year": "2015",
+    "genre_id": "history_nf",
+    "isbn": "9788972915812",
+    "class_no": "901",
+    "description": "역사는 현재와 과거의 끊임없는 대화라는 통찰을 제시한 역사학 입문 고전."
+  },
+  {
+    "title": "나의 문화유산답사기 1",
+    "author": "유홍준",
+    "publisher": "창비",
+    "publish_year": "2011",
+    "genre_id": "history_nf",
+    "isbn": "9788936472016",
+    "class_no": "911.02",
+    "description": "남도의 문화유산을 따라 걸으며 우리 역사와 미의식을 생생하게 풀어낸 답사기."
+  },
+  {
+    "title": "소피의 세계",
+    "author": "요슈타인 가아더",
+    "publisher": "현암사",
+    "publish_year": "2018",
+    "genre_id": "philosophy",
+    "isbn": "9788932319223",
+    "class_no": "160",
+    "description": "수수께끼 편지를 계기로 서양 철학사의 흐름을 흥미롭게 따라가는 철학 입문서."
+  },
+  {
+    "title": "정의란 무엇인가",
+    "author": "마이클 샌델",
+    "publisher": "와이즈베리",
+    "publish_year": "2014",
+    "genre_id": "philosophy",
+    "isbn": "9788937834790",
+    "class_no": "193",
+    "description": "일상과 사회의 딜레마를 통해 공리주의, 자유주의, 공동체주의 정의관을 탐구하는 책."
+  },
+  {
+    "title": "차라투스트라는 이렇게 말했다",
+    "author": "프리드리히 니체",
+    "publisher": "민음사",
+    "publish_year": "2004",
+    "genre_id": "philosophy",
+    "isbn": "9788937461002",
+    "class_no": "165.4",
+    "description": "기존 가치의 전복과 자기 극복, 영원회귀 사상을 시적 언어로 설파한 철학서."
+  },
+  {
+    "title": "명상록",
+    "author": "마르쿠스 아우렐리우스",
+    "publisher": "현대지성",
+    "publish_year": "2018",
+    "genre_id": "philosophy",
+    "isbn": "9791187142317",
+    "class_no": "160.2",
+    "description": "로마 황제가 스스로에게 남긴 내면 성찰과 스토아 철학의 지혜."
+  },
+  {
+    "title": "코스모스",
+    "author": "칼 세이건",
+    "publisher": "사이언스북스",
+    "publish_year": "2006",
+    "genre_id": "science",
+    "isbn": "9788983711892",
+    "class_no": "443",
+    "description": "우주의 기원부터 인류의 탐험까지 과학과 문명을 아우르는 천문학 교양의 고전."
+  },
+  {
+    "title": "이기적 유전자",
+    "author": "리처드 도킨스",
+    "publisher": "을유문화사",
+    "publish_year": "2018",
+    "genre_id": "science",
+    "isbn": "9788932473901",
+    "class_no": "476",
+    "description": "생명의 진화를 유전자 중심의 관점에서 명쾌하게 설명한 진화생물학 명저."
+  },
+  {
+    "title": "다정한 것이 살아남는다",
+    "author": "브라이언 헤어, 버네사 우즈",
+    "publisher": "디플롯",
+    "publish_year": "2021",
+    "genre_id": "science",
+    "isbn": "9791197254642",
+    "class_no": "479",
+    "description": "호모 사피엔스의 생존 비결이 경쟁이 아닌 친화력과 협력에 있음을 밝힌 진화인류학서."
+  },
+  {
+    "title": "시간의 역사",
+    "author": "스티븐 호킹",
+    "publisher": "까치",
+    "publish_year": "2016",
+    "genre_id": "science",
+    "isbn": "9788972916161",
+    "class_no": "423",
+    "description": "빅뱅, 블랙홀, 시간의 화살 등 현대 물리학의 핵심 개념을 대중에게 소개한 책."
+  },
+  {
+    "title": "돈의 심리학",
+    "author": "모건 하우절",
+    "publisher": "인플루엔셜",
+    "publish_year": "2021",
+    "genre_id": "economy",
+    "isbn": "9791191056372",
+    "class_no": "327",
+    "description": "투자 수익률보다 인간의 심리와 태도가 부를 결정짓는 20가지 돈의 법칙."
+  },
+  {
+    "title": "죽은 경제학자의 살아있는 아이디어",
+    "author": "토드 부크홀츠",
+    "publisher": "김영사",
+    "publish_year": "2019",
+    "genre_id": "economy",
+    "isbn": "9788934984498",
+    "class_no": "320.9",
+    "description": "애덤 스미스부터 현대 경제학자까지 핵심 경제 사상을 쉽고 유쾌하게 풀어낸 책."
+  },
+  {
+    "title": "제로 투 원",
+    "author": "피터 틸",
+    "publisher": "한국경제신문",
+    "publish_year": "2014",
+    "genre_id": "economy",
+    "isbn": "9788947529792",
+    "class_no": "325",
+    "description": "기존 시장의 경쟁을 넘어 새로운 가치를 창조하는 스타트업과 혁신의 전략."
+  },
+  {
+    "title": "21세기 자본",
+    "author": "토마 피케티",
+    "publisher": "글항아리",
+    "publish_year": "2014",
+    "genre_id": "economy",
+    "isbn": "9788967351335",
+    "class_no": "321",
+    "description": "방대한 역사 데이터를 바탕으로 자본 수익률과 소득 불평등의 구조를 분석한 역작."
+  },
+  {
+    "title": "개인주의자 선언",
+    "author": "문유석",
+    "publisher": "문학동네",
+    "publish_year": "2015",
+    "genre_id": "humanities",
+    "isbn": "9788954637756",
+    "class_no": "331",
+    "description": "집단주의 사회에서 합리적 개인주의의 가치를 성찰하는 현직 판사의 사회 에세이."
+  },
+  {
+    "title": "공정하다는 착각",
+    "author": "마이클 샌델",
+    "publisher": "와이즈베리",
+    "publish_year": "2020",
+    "genre_id": "humanities",
+    "isbn": "9791164136452",
+    "class_no": "301",
+    "description": "능력주의 신화가 만들어낸 오만과 불평등을 비판적으로 짚어내는 사회철학서."
+  },
+  {
+    "title": "지적 대화를 위한 넓고 얕은 지식 1",
+    "author": "채사장",
+    "publisher": "웨일북",
+    "publish_year": "2020",
+    "genre_id": "humanities",
+    "isbn": "9791190313186",
+    "class_no": "001",
+    "description": "역사, 경제, 정치, 사회, 윤리를 하나의 흐름으로 연결해 이해하는 인문 교양 입문서."
+  },
+  {
+    "title": "미움받을 용기",
+    "author": "기시미 이치로, 고가 후미타케",
+    "publisher": "인플루엔셜",
+    "publish_year": "2014",
+    "genre_id": "humanities",
+    "isbn": "9791191056556",
+    "class_no": "189",
+    "description": "아들러 심리학을 통해 타인의 시선에서 벗어나 자유롭게 살아가는 법을 묻는 대화편."
+  }
+]

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>맞춤형 책 추천기 · 국립중앙도서관 Open API</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <p class="eyebrow">국립중앙도서관 Open API 연동</p>
+        <h1>조건별 랜덤 책 추천기</h1>
+        <p class="subtitle">상위 장르만 골라도 하위 목록 전체에서 읽지 않은 책을 랜덤으로 골라드립니다.</p>
+      </div>
+      <button id="toggleSettingsBtn" class="btn btn-secondary" type="button">API 설정</button>
+    </header>
+
+    <section id="settingsPanel" class="card settings-panel hidden">
+      <div class="card-header">
+        <h2>국립중앙도서관 Open API 설정</h2>
+        <span id="apiStatusBadge" class="badge">확인 중...</span>
+      </div>
+      <form id="configForm" class="settings-form">
+        <label class="field">
+          <span>Open API 인증키 (선택)</span>
+          <input id="apiKeyInput" type="password" placeholder="인증키를 입력하지 않으면 기본 큐레이션 도서로 동작합니다" autocomplete="off" />
+        </label>
+        <label class="field">
+          <span>데이터 소스 모드</span>
+          <select id="apiModeSelect">
+            <option value="auto">자동 (키가 있으면 소장자료 검색 API, 없으면 샘플)</option>
+            <option value="search">국립중앙도서관 소장자료 검색 API (search.do)</option>
+            <option value="saseo">국립중앙도서관 사서추천도서 API (saseoApi.do)</option>
+            <option value="sample">오프라인 기본 샘플 데이터만 사용</option>
+          </select>
+        </label>
+        <div class="settings-actions">
+          <button type="submit" class="btn btn-primary">설정 저장</button>
+          <button type="button" id="clearKeyBtn" class="btn btn-ghost">API 키 삭제</button>
+        </div>
+      </form>
+    </section>
+
+    <main class="main-grid">
+      <section class="card selector-card">
+        <h2>1. 추천 조건 선택</h2>
+
+        <div class="level-block">
+          <span class="level-label">1단계 · 대분류</span>
+          <div id="level1Buttons" class="chip-group"></div>
+        </div>
+
+        <div id="level2Block" class="level-block hidden">
+          <span class="level-label">2단계 · 세부 장르 (선택하지 않으면 대분류 전체에서 랜덤 추천)</span>
+          <div id="level2Buttons" class="chip-group"></div>
+        </div>
+
+        <div id="level3Block" class="level-block hidden">
+          <span class="level-label">3단계 · 소설 세부 장르 (선택하지 않으면 소설 전체에서 랜덤 추천)</span>
+          <div id="level3Buttons" class="chip-group"></div>
+        </div>
+
+        <div class="selection-summary">
+          <div>
+            <span class="summary-caption">현재 추천 범위</span>
+            <strong id="selectionSummaryText">대분류(문학 또는 비문학)를 먼저 선택해 주세요.</strong>
+          </div>
+          <button id="recommendBtn" class="btn btn-primary btn-large" type="button" disabled>
+            랜덤 책 추천받기
+          </button>
+        </div>
+
+        <p id="errorBanner" class="banner banner-error hidden"></p>
+        <p id="noticeBanner" class="banner banner-notice hidden"></p>
+
+        <article id="resultCard" class="result-card hidden">
+          <div class="result-top">
+            <span id="resultGenreBadge" class="badge badge-accent"></span>
+            <span id="resultSourceBadge" class="badge"></span>
+          </div>
+          <h3 id="resultTitle"></h3>
+          <p id="resultMeta" class="result-meta"></p>
+          <p id="resultDesc" class="result-desc"></p>
+          <div id="resultExtra" class="result-extra"></div>
+          <div class="result-footer">
+            <span class="logged-note">추천 로그에 자동 기록되었습니다.</span>
+            <a id="resultDetailLink" class="link-btn hidden" target="_blank" rel="noopener noreferrer">국립중앙도서관 상세 보기</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="card log-card">
+        <div class="card-header">
+          <h2>2. 추천 및 독서 로그</h2>
+          <span id="logCountBadge" class="badge">0권</span>
+        </div>
+
+        <div class="filter-tabs" role="tablist">
+          <button class="tab-btn active" data-filter="all" type="button">전체</button>
+          <button class="tab-btn" data-filter="unread" type="button">읽기 전 / 읽는 중</button>
+          <button class="tab-btn" data-filter="read" type="button">완독 (추천 제외)</button>
+        </div>
+
+        <div id="logList" class="log-list">
+          <p class="empty-state">아직 추천받은 책이 없습니다. 왼쪽에서 조건을 골라 책을 추천받아 보세요.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
