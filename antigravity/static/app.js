@@ -15,6 +15,9 @@ const SOURCE_LABELS = {
 };
 
 const el = {
+  themeToggleBtn: document.getElementById("themeToggleBtn"),
+  themeIcon: document.getElementById("themeIcon"),
+  themeLabel: document.getElementById("themeLabel"),
   toggleSettingsBtn: document.getElementById("toggleSettingsBtn"),
   settingsPanel: document.getElementById("settingsPanel"),
   apiStatusBadge: document.getElementById("apiStatusBadge"),
@@ -388,6 +391,26 @@ async function submitMarkAsRead(entryId, review) {
   }
 }
 
+function applyTheme(theme) {
+  const next = theme === "dark" ? "dark" : "light";
+  document.documentElement.setAttribute("data-theme", next);
+  localStorage.setItem("theme", next);
+  if (el.themeIcon && el.themeLabel) {
+    el.themeIcon.textContent = next === "dark" ? "☀️" : "🌙";
+    el.themeLabel.textContent = next === "dark" ? "라이트 모드" : "다크 모드";
+  }
+}
+
+function initTheme() {
+  const current = document.documentElement.getAttribute("data-theme") || "light";
+  applyTheme(current);
+}
+
+el.themeToggleBtn.addEventListener("click", () => {
+  const current = document.documentElement.getAttribute("data-theme");
+  applyTheme(current === "dark" ? "light" : "dark");
+});
+
 el.toggleSettingsBtn.addEventListener("click", () => {
   el.settingsPanel.classList.toggle("hidden");
 });
@@ -438,4 +461,5 @@ document.querySelectorAll(".tab-btn").forEach((btn) => {
   });
 });
 
+initTheme();
 Promise.all([loadGenres(), loadLogs(), loadConfig()]);

@@ -1,19 +1,40 @@
 :root {
-  --bg: #f6f3ec;
+  --bg: #f7f7f5;
   --surface: #ffffff;
-  --surface-alt: #faf8f3;
-  --text: #1f2421;
-  --muted: #626b65;
-  --border: #e2ddd2;
-  --accent: #2c5f4b;
-  --accent-hover: #214939;
-  --accent-soft: #e4efe9;
-  --warm: #b5651d;
-  --warm-soft: #f9ede2;
+  --surface-alt: #f2f2ef;
+  --surface-result: #f4f8f6;
+  --text: #181a1b;
+  --muted: #666d74;
+  --border: #e4e5e1;
+  --border-result: #cfe0d7;
+  --accent: #245c46;
+  --accent-hover: #1b4736;
+  --accent-soft: #e3efe9;
+  --warm: #a65917;
+  --warm-soft: #faeee2;
   --danger: #b42318;
   --danger-soft: #fef3f2;
-  --radius: 14px;
-  --shadow: 0 8px 24px rgba(31, 36, 33, 0.06);
+  --radius: 16px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 8px 24px rgba(16, 24, 40, 0.04);
+}
+
+[data-theme="dark"] {
+  --bg: #111315;
+  --surface: #181b1e;
+  --surface-alt: #202428;
+  --surface-result: #192420;
+  --text: #eef1f4;
+  --muted: #98a2ad;
+  --border: #2a2f35;
+  --border-result: #2a463a;
+  --accent: #4aa57e;
+  --accent-hover: #3d8e6b;
+  --accent-soft: rgba(74, 165, 126, 0.16);
+  --warm: #e29d58;
+  --warm-soft: rgba(226, 157, 88, 0.15);
+  --danger: #f97066;
+  --danger-soft: rgba(249, 112, 102, 0.14);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.25), 0 10px 28px rgba(0, 0, 0, 0.28);
 }
 
 * {
@@ -26,12 +47,13 @@ body {
   background: var(--bg);
   color: var(--text);
   line-height: 1.55;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .container {
-  max-width: 1180px;
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 28px 20px 56px;
+  padding: 32px 20px 64px;
 }
 
 .header {
@@ -39,12 +61,25 @@ body {
   justify-content: space-between;
   align-items: flex-start;
   gap: 16px;
-  margin-bottom: 22px;
+  margin-bottom: 24px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+  .header {
+    flex-direction: column;
+  }
 }
 
 .eyebrow {
   margin: 0 0 4px;
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   font-weight: 700;
   color: var(--accent);
   letter-spacing: 0.04em;
@@ -52,27 +87,32 @@ body {
 
 h1 {
   margin: 0;
-  font-size: 1.9rem;
+  font-size: 1.75rem;
+  font-weight: 750;
+  letter-spacing: -0.02em;
   line-height: 1.25;
 }
 
 .subtitle {
   margin: 6px 0 0;
   color: var(--muted);
-  font-size: 0.96rem;
+  font-size: 0.94rem;
 }
 
 h2 {
-  margin: 0 0 14px;
-  font-size: 1.15rem;
+  margin: 0 0 16px;
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
 }
 
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 22px;
+  padding: 24px;
   box-shadow: var(--shadow);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .card-header {
@@ -80,7 +120,7 @@ h2 {
   justify-content: space-between;
   align-items: center;
   gap: 12px;
-  margin-bottom: 14px;
+  margin-bottom: 16px;
 }
 
 .card-header h2 {
@@ -89,12 +129,12 @@ h2 {
 
 .main-grid {
   display: grid;
-  grid-template-columns: 1.08fr 0.92fr;
+  grid-template-columns: 1.06fr 0.94fr;
   gap: 20px;
   align-items: start;
 }
 
-@media (max-width: 920px) {
+@media (max-width: 900px) {
   .main-grid {
     grid-template-columns: 1fr;
   }
@@ -125,8 +165,9 @@ h2 {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  font-size: 0.88rem;
+  font-size: 0.85rem;
   font-weight: 600;
+  color: var(--muted);
 }
 
 .field input,
@@ -137,8 +178,17 @@ h2 {
   border: 1px solid var(--border);
   border-radius: 10px;
   font: inherit;
+  font-size: 0.92rem;
   background: var(--surface-alt);
   color: var(--text);
+  outline: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.field input:focus,
+.field select:focus,
+.review-input:focus {
+  border-color: var(--accent);
 }
 
 .settings-actions {
@@ -152,8 +202,8 @@ h2 {
 
 .level-label {
   display: block;
-  font-size: 0.86rem;
-  font-weight: 700;
+  font-size: 0.82rem;
+  font-weight: 650;
   color: var(--muted);
   margin-bottom: 8px;
 }
@@ -165,13 +215,13 @@ h2 {
 }
 
 .chip {
-  padding: 9px 15px;
+  padding: 8px 15px;
   border-radius: 999px;
   border: 1px solid var(--border);
   background: var(--surface-alt);
   color: var(--text);
   font: inherit;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.15s ease;
@@ -190,6 +240,7 @@ h2 {
 .chip.chip-all.active {
   background: var(--warm);
   border-color: var(--warm);
+  color: #fff;
 }
 
 .selection-summary {
@@ -213,23 +264,35 @@ h2 {
 
 .summary-caption {
   display: block;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   color: var(--muted);
+  margin-bottom: 2px;
+}
+
+.summary-text-wrap strong {
+  font-size: 0.94rem;
 }
 
 .btn {
   border: none;
   border-radius: 10px;
-  padding: 10px 16px;
+  padding: 9px 15px;
   font: inherit;
+  font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
-  transition: background 0.15s ease, opacity 0.15s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
 }
 
 .btn:disabled {
   opacity: 0.45;
   cursor: not-allowed;
+}
+
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .btn-primary {
@@ -257,14 +320,19 @@ h2 {
   border: 1px solid var(--border);
 }
 
+.btn-ghost:hover {
+  color: var(--text);
+  background: var(--surface-alt);
+}
+
 .btn-large {
-  padding: 12px 20px;
+  padding: 11px 18px;
   white-space: nowrap;
 }
 
 .btn-sm {
   padding: 6px 12px;
-  font-size: 0.85rem;
+  font-size: 0.84rem;
 }
 
 .badge {
@@ -272,8 +340,8 @@ h2 {
   align-items: center;
   padding: 3px 10px;
   border-radius: 999px;
-  font-size: 0.78rem;
-  font-weight: 700;
+  font-size: 0.76rem;
+  font-weight: 650;
   background: var(--surface-alt);
   border: 1px solid var(--border);
   color: var(--muted);
@@ -293,9 +361,9 @@ h2 {
 
 .banner {
   margin: 14px 0 0;
-  padding: 11px 14px;
+  padding: 10px 14px;
   border-radius: 10px;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
 }
 
 .banner-error {
@@ -305,15 +373,15 @@ h2 {
 
 .banner-notice {
   background: var(--warm-soft);
-  color: #7c4310;
+  color: var(--warm);
 }
 
 .result-card {
   margin-top: 18px;
-  padding: 18px;
-  border-radius: 12px;
-  border: 1px solid #cfe0d6;
-  background: #f8fbf9;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid var(--border-result);
+  background: var(--surface-result);
 }
 
 .result-top {
@@ -321,18 +389,19 @@ h2 {
   justify-content: space-between;
   gap: 8px;
   flex-wrap: wrap;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .result-card h3 {
-  margin: 0 0 6px;
-  font-size: 1.3rem;
+  margin: 0 0 4px;
+  font-size: 1.28rem;
+  letter-spacing: -0.015em;
 }
 
 .result-meta {
-  margin: 0 0 10px;
+  margin: 0 0 12px;
   color: var(--muted);
-  font-size: 0.92rem;
+  font-size: 0.9rem;
 }
 
 .result-desc {
@@ -341,7 +410,7 @@ h2 {
 }
 
 .result-extra {
-  font-size: 0.84rem;
+  font-size: 0.8rem;
   color: var(--muted);
   margin-bottom: 12px;
 }
@@ -352,8 +421,8 @@ h2 {
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
-  border-top: 1px solid #dce9e1;
-  padding-top: 10px;
+  border-top: 1px solid var(--border-result);
+  padding-top: 12px;
 }
 
 .logged-note {
@@ -363,7 +432,7 @@ h2 {
 }
 
 .link-btn {
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   font-weight: 600;
   color: var(--accent);
   text-decoration: none;
@@ -387,22 +456,23 @@ h2 {
   background: var(--surface-alt);
   color: var(--muted);
   font: inherit;
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   font-weight: 600;
   cursor: pointer;
+  transition: all 0.15s ease;
 }
 
 .tab-btn.active {
   background: var(--text);
   border-color: var(--text);
-  color: #fff;
+  color: var(--surface);
 }
 
 .log-list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  max-height: 640px;
+  gap: 10px;
+  max-height: 620px;
   overflow-y: auto;
   padding-right: 4px;
 }
@@ -414,10 +484,6 @@ h2 {
   background: var(--surface-alt);
 }
 
-.log-item.is-read {
-  background: #fcfaf7;
-}
-
 .log-item-head {
   display: flex;
   justify-content: space-between;
@@ -427,13 +493,13 @@ h2 {
 
 .log-title {
   margin: 0;
-  font-size: 1rem;
+  font-size: 0.98rem;
   font-weight: 700;
 }
 
 .log-sub {
   margin: 4px 0 0;
-  font-size: 0.85rem;
+  font-size: 0.83rem;
   color: var(--muted);
 }
 
@@ -441,9 +507,9 @@ h2 {
   margin: 10px 0 0;
   padding: 9px 12px;
   border-radius: 8px;
-  background: #fff;
+  background: var(--surface);
   border: 1px solid var(--border);
-  font-size: 0.88rem;
+  font-size: 0.87rem;
 }
 
 .review-form {
@@ -461,6 +527,7 @@ h2 {
 .empty-state {
   text-align: center;
   color: var(--muted);
-  padding: 28px 12px;
+  padding: 36px 12px;
   margin: 0;
+  font-size: 0.92rem;
 }

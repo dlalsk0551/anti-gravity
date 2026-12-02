@@ -226,6 +226,7 @@ class WebApiIntegrationTests(unittest.TestCase):
         status, html = self._dispatch("GET", "/")
         self.assertEqual(status, 200)
         self.assertIn("조건별 랜덤 책 추천기", html)
+        self.assertIn('id="themeToggleBtn"', html)
 
         status, genres_data = self._request_json("GET", "/api/genres")
         self.assertEqual(status, 200)

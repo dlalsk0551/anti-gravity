@@ -6,8 +6,10 @@ from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 from pathlib import Path
+import threading
 from typing import Any
 from urllib.parse import urlparse
+import webbrowser
 
 from book_recommender.genres import serialize_genre_tree
 from book_recommender.recommender import (
@@ -169,16 +171,30 @@ def make_handler(storage: ReadingLogStorage, recommender: BookRecommender):
     return AppHandler
 
 
-def run_web_server(host: str = "127.0.0.1", port: int = 8000) -> None:
+def run_web_server(
+    host: str = "127.0.0.1",
+    port: int = 8000,
+    open_browser: bool = True,
+) -> None:
     """Start the local web server until interrupted."""
     storage = ReadingLogStorage()
     recommender = BookRecommender(storage=storage)
     server = ThreadingHTTPServer((host, port), make_handler(storage, recommender))
-    print(f"도서 추천 프로그램이 실행 중입니다: http://{host}:{port}")
+    url = f"http://{host}:{port}"
+    print(f"도서 추천 프로그램이 실행 중입니다: {url}")
     print("종료하려면 Ctrl+C를 누르세요.")
+
+    browser_timer: threading.Timer | None = None
+    if open_browser:
+        browser_timer = threading.Timer(0.6, lambda: webbrowser.open(url))
+        browser_timer.daemon = True
+        browser_timer.start()
+
     try:
         server.serve_forever()
     except KeyboardInterrupt:
         print("\n서버를 종료합니다.")
     finally:
+        if browser_timer is not None:
+            browser_timer.cancel()
         server.server_close()
